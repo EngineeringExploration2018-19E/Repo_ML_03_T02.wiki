@@ -1,4 +1,5 @@
 #                                          GATHERING PERTINENT INFORMATION 
+
 **1.NEED STATEMENT:** Automated Missile Launcher.
 
 **2.DESIGNERS:** Prithviraj.S.K , Venugopal.K.P, Shivani.D, Anjali.C   
@@ -73,7 +74,7 @@ This site gives information on Missile guidance electronics assembly for . porta
 
 a: https://www.instructables.com/id/Wireless-Arduino-Controlled-Tank-nRF24L01/
 
-![](![1 1](https://user-images.githubusercontent.com/42526881/45889216-80230180-bddd-11e8-8aca-2897dded1544.jpg)
+![1 1](https://user-images.githubusercontent.com/42526881/45889216-80230180-bddd-11e8-8aca-2897dded1544.jpg)
 
                                     fig1.1(picture of wireless Arduino controlled tank)
 
@@ -360,7 +361,7 @@ fig1.9(infrared -battling  tank)
 
 
 
-![1 11](https://user-images.githubusercontent.com/42526881/45894611-7e146f00-bdec-11e8-83cc-52888b62844c.jpg)
+
 
 
 
