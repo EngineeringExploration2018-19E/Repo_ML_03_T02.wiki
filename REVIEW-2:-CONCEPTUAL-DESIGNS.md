@@ -1,0 +1,119 @@
+ #  CONCEPTUAL DESIGN     
+
+ ## Task 2.1: For the chosen need statement, write the problem definition
+  
+ ### To design an automated missile launching tank which should hit the target with accuracy. The tank should launch at least 4 missiles at the minimum distance of 8 feet. The tank should be of minimum weight and with precise in dimensions which should be user friendly and manufactured with available materials within Rs.4000/-.The tank should be wireless controlled and terrain movable.
+
+
+
+
+
+
+
+## Task 2.2: Write Use case diagram to represent the above system.
+	
+
+
+
+Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
+
+|**Use case1**:**Wirelesscontrol**|**Subfunctions list**: 1)***Transmitting signals & receiving signals***:Through wireless control we will send all the signals to the machine. Machine will receive the signals and performs its various functions.|
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|**Use case 2**:**manual loading of missiles**|**Subfunctions List**:**1)manual loading of missiles**|
+|**Use case 3**:**launching of missiles**|**Subfunctions List**:1)***Sensing and locating target***: **Machine sensors will sense the target and locate the exact target**.2)***setting of barrel position***: **Next machine will set barrel and loading of missiles for the launching of the missiles.**3)***Launching***:** Launching the missiles.**|
+
+ Task 2.4: List the inputs, outputs of the system and represent black box model 
+
+|Inputs|Outputs|
+|------|-------|
+|1.current|	1.mechanism|
+|2.ping-pong balls|	2.launching ping-pong balls|
+|3.controls|	3.various functions|
+
+
+
+	
+Task 2.5: Write the glass box representation of the above system
+
+
+
+
+
+
+
+
+
+                                                                                                                                     
+                                                                                                                  	
+                                                                                                                                           
+	
+
+
+
+
+
+
+
+Task 2.6: Complete the morphological chart by exploring the other means of alternative 
+ achieving the subfunctions. (You are allowed to use internet to explore means)
+
+|Function|	Mean1|	Mean2	|Mean3|	Mean4|
+|--------|-----------|----------|-----|------|
+|1.transmitting and receiving signals|Bluetooth module|	Wi-Fi connection|	Electric Imp|	nRF24L01 wireless modules|
+|2.storing of missiles |	cylindrical	|square|	octagonal|heptagonal|
+|3.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
+|4.setting of barrel positions|hydraulics|linkage|pulley and motor|dc motor|
+|5.Missile launching |	Roller mechanism |Spring mechanism|Retractable pen mechanism|CombustionExplosive gas mechanism|
+
+
+ 
+
+
+
+
+
+
+Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
+Concept 1
+
+
+
+
+
+
+
+
+
+
+Concept 2
+
+
+
+
+
+
+
+
+
+
+
+
+Concept 3
+
+
+
+
+
+
+
+
+
+
+
+Concept 4
+
+
+
+
+
+
