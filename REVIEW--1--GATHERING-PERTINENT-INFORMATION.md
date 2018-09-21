@@ -1,11 +1,11 @@
 #                                          GATHERING PERTINENT INFORMATION 
-1.NEED STATEMENT: Automated Missile Launcher.
+**1.NEED STATEMENT:** Automated Missile Launcher.
 
-2.DESIGNERS: Prithviraj.S.K , Venugopal.K.P, Shivani.D, Anjali.C   
+**2.DESIGNERS:** Prithviraj.S.K , Venugopal.K.P, Shivani.D, Anjali.C   
 
-3.CLIENTS: Manikanta sir
+**3.CLIENTS:** Manikanta sir
 
-4.USERS: Manikanta sir
+**4.USERS:** Manikanta sir
 
  
 ## Introduction:-
@@ -63,75 +63,108 @@ j: https://www.youtube.com/watch?v=KDxu5Efy824
 which is wireless controlled and it is also made from card board and D.C.Motors. 
 
 ###  B.) Journals and patents:-
+
 a: https://patents.google.com/patent/US5106033A/en
+
 This site gives information on Missile guidance electronics assembly for . portable guided missile launcher. It is a tube-launched, optically-tracked, wire guided (TOW) portable guided missile system  includes a launch tube  mounted on a tripod  or vehicle, and an optical/thermal sighting and tracking assembly  mounted on and aligned with the launch tube . The system operator  mechanically trains the assembly  to maintain a target  visually centred in a reticle, thereby establishing a line-of-sight  to the target . The assembly  tracks the target optically or thermally, and feeds guidance signals to the missile through a wire  to maintain the missile flight path coincident with the line-of-sight . An improved missile guidance electronics unit  is environmentally sealed in a small housing which removably fits into a compartment  in the sighting and tracking assembly , thereby enabling the optical/thermal sighting and tracking elements  and guidance electronics  to be integrated into a compact, unitary assembly .
 
 ### C.)Online sites:
+
 a: https://www.instructables.com/id/Wireless-Arduino-Controlled-Tank-nRF24L01/
 
                                     fig1.1(picture of wireless Arduino controlled tank)
+
 This sites gives information on how to develop a tank  and control(majorly motion) it wireless Today I'll be showing you how to build an Arduino controlled tank and remote. The 3d printed parts of the tank (with the exception of the controller, track guide and tank cover) were designed by timmiclark and can be found
 
 b: https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer/
-                                  fig1.2(picture of Bluetooth controlled wireless robot)
+
+
+                                 fig1.2(picture of Bluetooth controlled wireless robot)
+
 This site give the information on developing a tank which Is Bluetooth controlled and with an additional spy camera  and also how to make wireless robot controlled with Bluetooth module. The best feature of this robot is wireless camera working over wiffi.in above picture you can see my phone working as camera.my phone is connected to home Wi-Fi  and the Android app named Air Droid is used for Wireless camera.
 for remote control over Bluetooth  have used this application Bluetooth Electronics
 
-c: https://www.instructables.com/id/arduino-bluetooth-tank/                              
+c: https://www.instructables.com/id/arduino-bluetooth-tank/ 
+                             
                                   fig1.3(picture of both  wireless and Arduino controlled tank.)
+
 This site gives information on  both  wireless and Arduino controlled tank. Building an Arduino Bluetooth tank to learn how to programming and how Bluetooth communication works between android smart phone and HC-06 or HC-05 Bluetooth module. The objective of the robotic arm are allow user to control and catch or pick up something that assisted by a ping sensor
 
 d: https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
+
                                           fig1.4(picture of automated missile launcher)
+
 This site gives information on making of automated missile launcher. this is a demonstration of one military application in which the system automatically launches a missile when any object is detected and it comes within the range. In the actual system, there is microwave RADAR that detects any object and immediately fires the missile to shoot the target. Here in given system, it uses an ultrasonic sensor to detect any object. The sensor scans complete 360o circle by rotating continuously and when it detects any object that is within 2 feet (60 cm) range, it launches the missile. It is built using an AT89C51 microcontroller. It also uses LCD to display a different message as well as the distance of an object. 
 
 ## 2. Existing solutions to the problem:
+
 a: https://www.youtube.com/watch?v=TdwFzZch6QY
+
 this video gives information about wireless ping pong ball launcher. A wirelessly controlled ping pong ball launcher, we called it Smartillery. Built with K'Nex, a few electronic parts, an STM8 board, Bluetooth receiver, a laptop, and menu created with the UnrealEngine 4.
  
 b:  https://www.youtube.com/watch?v=c76YgQ2bugs
+
 This video offers the ultimate compilation of the latest in Russian armed forces military hardware, technology, testing, training and live arms display! A multitude of the very best 21st century Russian made weapons of war; including tanks, personnel carriers, unmanned offensive vehicles, anti-tank, anti-aircraft artillery, and various logistical innovations and assets*.
 
 c: https://www.youtube.com/watch?v=PW8bQttpUXo
+
 in this video it is shown the making of American multiple launch rocket system MLRS model 
 it looks same as the original and it is made of card board and usual materials and also is wireless controlled. 
  
 d: https://www.youtube.com/watch?v=IOkgzxAo50Y
+
 this video give information about use of available technology in military for defence and 
 safety of the countries like India ,Russia ,Israel America etc.
 
 e: https://www.youtube.com/watch?v=fQSZjLw8jVQ
+
  this video gives detailed information on construction and working action of rc model scale tanks , rc military vehicles etc
 
  ## 3. DIY projects
 a: https://youtu.be/N7MK4p60rMw
+
 How to Make Powerful 4 Rocket Launcher
 
+
 b. https://youtu.be/P_I3oK9xVb4
+
 how to make tank rocket launcher -remote control tank
 
+
 c. https://youtu.be/P2BN2kDD0fI
+
 how to make an anti aircraft missiles
 
+
 d. https://youtu.be/kCe7EIu49rQ
+
 how to make  rc missile launcher tank from card board
 
+
 e: https://youtu.be/Z9liKH2rWvE
+
 how to make a remote control battle truck
+
  
 f: https://youtu.be/okw9m7kKcvA
+
 how to make a rc missile launcher truck of cardboard
 
+
 g: https://youtu.be/FLeVqeZHerE
+
 how to make a military missile launcher on a truck of cardboard
 
+
 h: https://youtube.com/watch?v=JqRP7MDZdlo
+
 how to make a military tank rc prototype
 
 Table 1.1
-SL.NO.}|COMPONENTS OR PARTS USED| MECHANISMS OR WORKING PRINCIPLE IDENTIFIED|LINKS
+SL.NO.}-COMPONENTS OR PARTS USED- MECHANISMS OR WORKING PRINCIPLE IDENTIFIE-LINKS
+
 -------|------------------------|-------------------------------------------|-----
-       ELECTRICAL (E)|MECHANICAL(M)		
+       ELECTRICAL (E)-MECHANICAL(M)		
 1.	Arduino Uno-E	Microcontroller	https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno
 
 2.	D.C. Motors-12V-EM	Converts electrical energy into mechanical energy	https://www.electrical4u.com/working-or-operating-principle-of-dc-motor/
