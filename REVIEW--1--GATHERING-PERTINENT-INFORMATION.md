@@ -161,9 +161,9 @@ h: https://youtube.com/watch?v=JqRP7MDZdlo
 how to make a military tank rc prototype
 
 Table 1.1
-SL.NO.}-COMPONENTS OR PARTS USED- MECHANISMS OR WORKING PRINCIPLE IDENTIFIE-LINKS
--------|------------------------|-------------------------------------------|-----
-       ELECTRICAL (E)-MECHANICAL(M)		
+SL.NO.} | COMPONENTS OR PARTS USED | MECHANISMS OR WORKING PRINCIPLE IDENTIFIED | LINKS
+--------|--------------------------|--------------------------------------------|-----
+      		
 1.	Arduino Uno-E	Microcontroller	https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno
 
 2.	D.C. Motors-12V-EM	Converts electrical energy into mechanical energy	https://www.electrical4u.com/working-or-operating-principle-of-dc-motor/
