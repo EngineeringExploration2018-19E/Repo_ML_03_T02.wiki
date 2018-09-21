@@ -100,6 +100,7 @@ This site gives information on  both  wireless and Arduino controlled tank. Buil
 d: https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
 
 ![1 4](https://user-images.githubusercontent.com/42526881/45889109-3b976600-bddd-11e8-9c26-3d6131d6fb53.gif)
+
                                           fig1.4(picture of automated missile launcher)
 
 This site gives information on making of automated missile launcher. this is a demonstration of one military application in which the system automatically launches a missile when any object is detected and it comes within the range. In the actual system, there is microwave RADAR that detects any object and immediately fires the missile to shoot the target. Here in given system, it uses an ultrasonic sensor to detect any object. The sensor scans complete 360o circle by rotating continuously and when it detects any object that is within 2 feet (60 cm) range, it launches the missile. It is built using an AT89C51 microcontroller. It also uses LCD to display a different message as well as the distance of an object. 
@@ -182,7 +183,7 @@ Table 1.1
 |8.|Wires|Assorted|	|
 
 
-4. Components & sub-components needed for  project :
+## 4. Components & sub-components needed for  project :
 
 •**Arduino Uno:** Arduino is a dev board based on AVR ATmega328 microcontroller. What is a microcontroller? Well, it’s a small single-core computer-on-chip. It runs the commands stored in flash memory, interacting with GPIO or calculating something. Microcontrollers may be programmed to emulate the functions of digital logic gates (AND, OR, NAND, NOR, etc.) in addition to a wide variety of combinational and multivibrator functions. The only real limits to what a microcontroller can do are memory (how large of a program may be stored) and input/output pins on the MCU chip.
 
@@ -205,9 +206,9 @@ At present there are no exact  existing  solutions for the given problem stateme
 
 a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_1_1?ie=UTF8&qid=1535374057&sr=8-1&keywords=remote+control+firing+tank
 
+![105](https://user-images.githubusercontent.com/42526881/45889266-9df06680-bddd-11e8-8369-a73442236a37.jpg)
 
-
-                                               fig1.5(remote controlled toy tank)
+                                      fig1.5(remote controlled toy tank)
 
  Functional Remote Control Tank: Forward, Backward, Right And Left 
 
@@ -220,6 +221,8 @@ a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_
 
 
 b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
+
+ ![1 6](https://user-images.githubusercontent.com/42526881/45889278-a5177480-bddd-11e8-89a2-9b9d7b1836a1.png)
 
                                  fig1.6(wireless remote controlled tank)
 
@@ -238,6 +241,8 @@ b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_
 
 c: https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/ref=sr_1_4?ie=UTF8&qid=1535374057&sr=8-4&keywords=remote+control+firing+tank
 
+![1 7](https://user-images.githubusercontent.com/42526881/45889304-b496bd80-bddd-11e8-9394-2e1f69a71a7a.png)
+
 
                                         fig1.7(infrared remote control tanks)
 
@@ -250,6 +255,9 @@ c: https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/r
  
 
 d: https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613.html?spm=a2700.7724838.2017115.2.5966bd1fyw2oDO&s=p
+
+![1 9](https://user-images.githubusercontent.com/42526881/45889305-b52f5400-bddd-11e8-81dc-f16134ee3ebb.jpg)
+
 
 
 
@@ -264,6 +272,8 @@ d: https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613
 •	Controlled by your iPod touch/iPhone device/iPad tablet.
 
 e: https://www.amazon.in/POCO-DIVO-Infrared-Battling-Military/dp/B0777GCTZQ/ref=pd_rhf_se_s_cp_0_1?_encoding=UTF8&pd_rd_i=B0777GCTZQ&pd_rd_r=JXJKJ6BECTZG6H4G1C31&pd_rd_w=tSrqC&pd_rd_wg=4v3ZP&psc=1&refRID=JXJKJ6BECTZG6H4G1C31
+
+![1 9](https://user-images.githubusercontent.com/42526881/45889306-b52f5400-bddd-11e8-9511-e4e25249df25.png)
 
 
                                             fig1.9(infrared -battling  tank)
@@ -347,24 +357,11 @@ fig1.9(infrared -battling  tank)
 
 
 
- 
-
-![1 1](https://user-images.githubusercontent.com/42526881/45889216-80230180-bddd-11e8-8aca-2897dded1544.jpg)
-![1 2](https://user-images.githubusercontent.com/42526881/45889221-85804c00-bddd-11e8-840c-9e20dc69c19a.jpg)
-
-
-![1 6](https://user-images.githubusercontent.com/42526881/45889278-a5177480-bddd-11e8-89a2-9b9d7b1836a1.png)
-![1 7](https://user-images.githubusercontent.com/42526881/45889304-b496bd80-bddd-11e8-9394-2e1f69a71a7a.png)
-![1 9](https://user-images.githubusercontent.com/42526881/45889305-b52f5400-bddd-11e8-81dc-f16134ee3ebb.jpg)
-![1 9](https://user-images.githubusercontent.com/42526881/45889306-b52f5400-bddd-11e8-9511-e4e25249df25.png)
 
 
 
 
 
 
-
-
- ![1 3](https://user-images.githubusercontent.com/42526881/45889240-8e711d80-bddd-11e8-83f1-11acc45d2bc3.jpg) ![105](https://user-images.githubusercontent.com/42526881/45889266-9df06680-bddd-11e8-8369-a73442236a37.jpg) ![1 6](https://user-images.githubusercontent.com/42526881/45889278-a5177480-bddd-11e8-89a2-9b9d7b1836a1.png) ![1 7](https://user-images.githubusercontent.com/42526881/45889304-b496bd80-bddd-11e8-9394-2e1f69a71a7a.png) ![1 9](https://user-images.githubusercontent.com/42526881/45889305-b52f5400-bddd-11e8-81dc-f16134ee3ebb.jpg) ![1 9](https://user-images.githubusercontent.com/42526881/45889306-b52f5400-bddd-11e8-9511-e4e25249df25.png))
  
 
