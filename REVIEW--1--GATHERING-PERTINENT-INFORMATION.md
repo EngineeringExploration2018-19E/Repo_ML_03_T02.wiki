@@ -218,8 +218,7 @@ a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_
 
 
 
-b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?
-ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
+b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
 
                                  fig1.6(wireless remote controlled tank)
 
