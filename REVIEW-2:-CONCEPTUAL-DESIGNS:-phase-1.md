@@ -1,0 +1,189 @@
+ #  CONCEPTUAL DESIGN     
+
+ ## Task 2.1: For the chosen need statement, write the problem definition
+  
+ ### To design an automated missile launching tank which should hit the target with accuracy. The tank should launch at least 4 missiles at the minimum distance of 8 feet. The tank should be of minimum weight and with precise in dimensions which should be user friendly and manufactured with available materials within Rs.4000/-.The tank should be wireless controlled and terrain movable.
+
+
+
+
+
+
+
+## Task 2.2: Write Use case diagram to represent the above system.
+
+![screenshot_20180922-003152](https://user-images.githubusercontent.com/42526881/45901181-ba04ff80-bdff-11e8-8351-dc53c03393e8.png)
+
+
+
+
+
+
+## Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
+
+|**Use case 1**:**Wirelesscontrol**|**Subfunctions list**: 1)***Transmitting signals & receiving signals***:Through wireless control we will send all the signals to the machine. Machine will receive the signals and performs its various functions.|
+|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|**Use case 2**:**manual loading of missiles**|**Subfunctions List**:**1)manual loading of missiles**|
+|**Use case 3**:**launching of missiles**|**Subfunctions List**:1)***Sensing and locating target***: **Machine sensors will sense the target and locate the exact target**.2)***setting of barrel position***: **Next machine will set barrel and loading of missiles for the launching of the missiles.**3)***Launching***:** Launching the missiles.**|
+
+##  Task 2.4: List the inputs, outputs of the system and represent black box model 
+
+|Inputs|Outputs|
+|------|-------|
+|1.current|	1.mechanism|
+|2.ping-pong balls|	2.launching ping-pong balls|
+|3.controls|	3.various functions|
+
+
+![screenshot_20180922-003206](https://user-images.githubusercontent.com/42526881/45901182-ba9d9600-bdff-11e8-94ff-57b98906a78a.png)
+
+
+
+
+	
+## Task 2.5: Write the glass box representation of the above system
+
+![screenshot_20180922-003213](https://user-images.githubusercontent.com/42526881/45901183-bb362c80-bdff-11e8-8b1e-884183233f91.png)
+
+	
+
+
+
+
+
+
+
+
+
+                                                                                                                                     
+                                                                                                                  	
+                                                                                                                                           
+	
+
+
+
+
+
+
+
+## Task 2.6: Complete the morphological chart by exploring the other means of alternative 
+ achieving the subfunctions. (You are allowed to use internet to explore means)
+
+|Function|	Mean1|	Mean2	|Mean3|	Mean4|
+|--------|-----------|----------|-----|------|
+|1.transmitting and receiving signals|Bluetooth module|	Wi-Fi connection|	Electric Imp|	nRF24L01 wireless modules|
+|2.storing of missiles |	cylindrical	|square|	octagonal|heptagonal|
+|3.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
+|4.setting of barrel positions|hydraulics|linkage|pulley and motor|dc motor|
+|5.Missile launching |	Roller mechanism |Spring mechanism|Retractable pen mechanism|CombustionExplosive gas mechanism|
+
+
+ 
+
+
+
+
+
+
+## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
+
+### Concept 1
+
+![img-20180921-wa0037 - copy - copy](https://user-images.githubusercontent.com/42526881/45899563-d0f52300-bdfa-11e8-983d-e60710747fce.jpg)
+
+                                                         fig1.1(concept 1) 
+
+-wirelessly controlled by bluetooth module
+
+-storage in cylindrical tube
+
+-setting of barrel positon by linkage mechanism
+
+-sensing and locating of target by IR sensor
+
+-launching by roller mechanisms
+
+
+
+
+
+
+
+### Concept 2
+
+
+![img-20180921-wa0038](https://user-images.githubusercontent.com/42526881/45899564-d0f52300-bdfa-11e8-8085-9d7acb4b7017.jpg)
+  
+                                                      fig1.2(concept 2)
+
+
+-wirelessly controlled by wifi module
+
+-storage in cylindrical tube
+
+-setting of barrel positon by hydraulics mechanism
+
+-sensing and locating of target by accelerometer sensor
+
+-launching by spring mechanisms
+
+
+
+
+
+
+
+
+
+
+
+### Concept 3
+
+
+
+
+
+
+![img-20180921-wa0040](https://user-images.githubusercontent.com/42526881/45899773-68f30c80-bdfb-11e8-80a6-510b2c10b038.jpg)
+
+                                                    fig1.3(concept 3)
+
+-wirelessly controlled by bluetooth module
+
+-storage in square box tube
+
+-setting of barrel positon by dc motor mechanism
+
+-sensing and locating of target by photodiode sensor
+
+-launching by spring  mechanisms
+
+
+
+
+
+
+
+
+
+
+### Concept 4
+
+
+
+![img-20180921-wa0039](https://user-images.githubusercontent.com/42526881/45899772-685a7600-bdfb-11e8-8c0c-07e601d80841.jpg)
+
+
+                                                      fig1.4(concept4)
+-wirelessly controlled by wifi module
+
+-storage in cylindrical tube
+
+-setting of barrel positon by linkage mechanism
+
+-sensing and locating of target by IR sensor
+
+-launching by roller mechanisms
+
+
+
