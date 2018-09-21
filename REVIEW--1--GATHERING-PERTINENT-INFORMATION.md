@@ -183,19 +183,20 @@ SL.NO.}-COMPONENTS OR PARTS USED- MECHANISMS OR WORKING PRINCIPLE IDENTIFIE-LINK
 
 
 4. Components & sub-components needed for  project :
-•	Arduino Uno: Arduino is a dev board based on AVR ATmega328 microcontroller. What is a microcontroller? Well, it’s a small single-core computer-on-chip. It runs the commands stored in flash memory, interacting with GPIO or calculating something. Microcontrollers may be programmed to emulate the functions of digital logic gates (AND, OR, NAND, NOR, etc.) in addition to a wide variety of combinational and multivibrator functions. The only real limits to what a microcontroller can do are memory (how large of a program may be stored) and input/output pins on the MCU chip.
+•**Arduino Uno:** Arduino is a dev board based on AVR ATmega328 microcontroller. What is a microcontroller? Well, it’s a small single-core computer-on-chip. It runs the commands stored in flash memory, interacting with GPIO or calculating something. Microcontrollers may be programmed to emulate the functions of digital logic gates (AND, OR, NAND, NOR, etc.) in addition to a wide variety of combinational and multivibrator functions. The only real limits to what a microcontroller can do are memory (how large of a program may be stored) and input/output pins on the MCU chip.
 
-•	D.C.Motors: A DC motor in simple words is a device that converts electrical energy (direct current system) into mechanical energy. It is of vital importance for the industry today and is equally important for engineers to look into the working principle of DC motor . To understand the operating principle of DC motor we need to first look into its constructional feature. The very basic construction of a DC motor contains a current carrying armature which is connected to the supply end through commutator segments and brushes. The armature is placed in between north south poles of a permanent or an electromagnet . If a current carrying conductor is placed in a magnetic field perpendicularly, then the conductor experiences a force in the direction mutually perpendicular to both the direction of field and the current carrying conductor. Fleming’s Left-Hand Rule can determine the direction of rotation of the motor. We extend the index finger, middle finger and thumb of our left-hand perpendicular to each other. The middle finger is in the direction of current in the conductor, and index finger is along the direction of magnetic field, i.e., north to south pole, then thumb indicates the direction of the created mechanical force.
+•**D.C.Motors:** A DC motor in simple words is a device that converts electrical energy (direct current system) into mechanical energy. It is of vital importance for the industry today and is equally important for engineers to look into the working principle of DC motor . To understand the operating principle of DC motor we need to first look into its constructional feature. The very basic construction of a DC motor contains a current carrying armature which is connected to the supply end through commutator segments and brushes. The armature is placed in between north south poles of a permanent or an electromagnet . If a current carrying conductor is placed in a magnetic field perpendicularly, then the conductor experiences a force in the direction mutually perpendicular to both the direction of field and the current carrying conductor. Fleming’s Left-Hand Rule can determine the direction of rotation of the motor. We extend the index finger, middle finger and thumb of our left-hand perpendicular to each other. The middle finger is in the direction of current in the conductor, and index finger is along the direction of magnetic field, i.e., north to south pole, then thumb indicates the direction of the created mechanical force.
 
-•	Servo Motor: A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism. If motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in a small and light weight packages. Doe to these features they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc. Servo motors are rated in kg/cm (kilogram per centimetre) most hobby servo motors are rated at 3kg/cm or 6kg/cm or 12kg/cm. This kg/cm tells you how much weight your servo motor can lift at a particular distance. For example: A 6kg/cm Servo motor should be able to lift 6kg if the load is suspended 1cm away from the motors shaft, the greater the distance the lesser the weight carrying capacity. The position of a servo motor is decided by electrical pulse and its circuitry is placed beside the motor.
+•**Servo Motor:** A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism. If motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in a small and light weight packages. Doe to these features they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc. Servo motors are rated in kg/cm (kilogram per centimetre) most hobby servo motors are rated at 3kg/cm or 6kg/cm or 12kg/cm. This kg/cm tells you how much weight your servo motor can lift at a particular distance. For example: A 6kg/cm Servo motor should be able to lift 6kg if the load is suspended 1cm away from the motors shaft, the greater the distance the lesser the weight carrying capacity. The position of a servo motor is decided by electrical pulse and its circuitry is placed beside the motor.
 
-•	Ultrasonic Sensor: Ultrasonic sensors emit short, high-frequency sound pulses at regular intervals. These propagate in the air at the velocity of sound. If they strike an object, then they are reflected back as echo signals to the sensor, which itself computes the distance to the target based on the time-span between emitting the signal and receiving the echo.
+•**Ultrasonic Sensor:** Ultrasonic sensors emit short, high-frequency sound pulses at regular intervals. These propagate in the air at the velocity of sound. If they strike an object, then they are reflected back as echo signals to the sensor, which itself computes the distance to the target based on the time-span between emitting the signal and receiving the echo.
 
 
 
 
 
 5. Direct solutions are available for the need statements:
+
 At present there are no exact  existing  solutions for the given problem statement but there are separate modules are available which can be combined to get the desired prototype.
 
  
@@ -203,14 +204,19 @@ At present there are no exact  existing  solutions for the given problem stateme
 
 a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_1_1?ie=UTF8&qid=1535374057&sr=8-1&keywords=remote+control+firing+tank
 
+
                                                fig1.4(remote controlled toy tank)
+
  Functional Remote Control Tank: Forward, Backward, Right And Left 
 •	Shooting Mode: Shoot Mode From The Remote Control 
 •	300 Degree Movement Of Tank’s Missile Gun. Buy 2 Tanks For Epic Shooting Game 
 •	Rechargeable Battery: 7.2 Volts Rechargeable Battery And Charger Included 
 
-b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
+b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?
+ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
+
                                  fig1.6(wireless remote controlled tank)
+
 •	Full Functional Remote Control Tank: Forward, Backward, Right And Left
 •	Shooting Mode: Shoot Mode From The Remote Control 
 •	300 Degree Movement Of Tank’s Missile Gun. Buy 2 Tanks For Epic Shooting Game 
@@ -219,7 +225,9 @@ b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_
 
 c: https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/ref=sr_1_4?ie=UTF8&qid=1535374057&sr=8-4&keywords=remote+control+firing+tank
 
+
                                         fig1.7(infrared remote control tanks)
+
 •	1 Brand New Set of 2 IR Battle Tanks. Retail Box Includes: 
 •	2x Infrared Laser Battle Tanks. 
 •	2x Full Function Controllers 
@@ -227,7 +235,9 @@ c: https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/r
 d: https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613.html?spm=a2700.7724838.2017115.2.5966bd1fyw2oDO&s=p
 
 
+
                                               fig1.8(Wi-Fi controlled tank)
+
 •	WIFI control with camera, real-time transmission.
 •	Adjustable camera streams live video and takes photos.
 •	Generates its own wireless connection for your device.
@@ -235,18 +245,22 @@ d: https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613
 
 e: https://www.amazon.in/POCO-DIVO-Infrared-Battling-Military/dp/B0777GCTZQ/ref=pd_rhf_se_s_cp_0_1?_encoding=UTF8&pd_rd_i=B0777GCTZQ&pd_rd_r=JXJKJ6BECTZG6H4G1C31&pd_rd_w=tSrqC&pd_rd_wg=4v3ZP&psc=1&refRID=JXJKJ6BECTZG6H4G1C31
 
+
                                             fig1.9(infrared -battling  tank)
+
 
 •	2.4Ghz technology allow up to 16 tanks to battle at the same time 
 •	2 Sets Replica of the M1A2 Abrams USA Battle Tank at 1/36 scale, Ready to Run 
 •	Vital Force 4 LED Indicator for Tank Battle, Demo playing function available 
 
 7. Calculate cost estimation for the existing solution. 
+
    :-  Rs.5000
 
 
 
 References:
+
 https://www.youtube.com
 
 https://www.instructables.com
@@ -263,29 +277,48 @@ https://www.gd-ots.com/missiles-and-rockets/missile-components
 
 
 fig1.1(picture of wireless Arduino controlled tank)
+
 https://www.instructables.com/id/Wireless-Arduino-Controlled-Tank-nRF24L01/
+
+
 fig1.2(picture of Bluetooth controlled wireless robot)
+
 https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer/
 
+
+
 fig1.3(picture of both  wireless and Arduino controlled tank.)
+
 https://www.instructables.com/id/arduino-bluetooth-tank/
                               
+
+
+
  fig1.4(picture of automated missile launcher)
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
 
+
 fig1.5(remote controlled toy tank)
+
 https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_1_1?ie=UTF8&qid=1535374057&sr=8-1&keywords=remote+control+firing+tank
 
+
 fig1.6(wireless remote controlled tank)
+
 https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
 
+
+
 fig1.7(infrared remote control tanks)
+
 https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/ref=sr_1_4?ie=UTF8&qid=1535374057&sr=8-4&keywords=remote+control+firing+tank
 
 fig1.8(Wi-Fi controlled tank)
+
 https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613.html?spm=a2700.7724838.2017115.2.5966bd1fyw2oDO&s=p
 
 fig1.9(infrared -battling  tank)
+
  https://www.amazon.in/POCO-DIVO-Infrared-Battling-Military/dp/B0777GCTZQ/ref=pd_rhf_se_s_cp_0_1?_encoding=UTF8&pd_rd_i=B0777GCTZQ&pd_rd_r=JXJKJ6BECTZG6H4G1C31&pd_rd_w=tSrqC&pd_rd_wg=4v3ZP&psc=1&refRID=JXJKJ6BECTZG6H4G1C31
 
 
