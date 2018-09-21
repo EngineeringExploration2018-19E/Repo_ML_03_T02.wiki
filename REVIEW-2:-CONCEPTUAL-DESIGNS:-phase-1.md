@@ -30,7 +30,7 @@
 
 |Inputs|Outputs|
 |------|-------|
-|1.current|	1.mechanism|
+|1.current|	1.sound and rotational energy|
 |2.ping-pong balls|	2.launching ping-pong balls|
 |3.controls|	3.various functions|
 
