@@ -11,7 +11,11 @@
 
 
 ## Task 2.2: Write Use case diagram to represent the above system.
-	
+
+![screenshot_20180922-003152](https://user-images.githubusercontent.com/42526881/45901181-ba04ff80-bdff-11e8-8351-dc53c03393e8.png)
+
+
+
 
 
 
@@ -31,9 +35,17 @@
 |3.controls|	3.various functions|
 
 
+![screenshot_20180922-003206](https://user-images.githubusercontent.com/42526881/45901182-ba9d9600-bdff-11e8-94ff-57b98906a78a.png)
+
+
+
 
 	
 ## Task 2.5: Write the glass box representation of the above system
+
+![screenshot_20180922-003213](https://user-images.githubusercontent.com/42526881/45901183-bb362c80-bdff-11e8-8b1e-884183233f91.png)
+
+	
 
 
 
