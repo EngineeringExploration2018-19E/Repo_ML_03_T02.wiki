@@ -1,38 +1,38 @@
 
 # PHASE 1: PROBLEM DEFINATION 
-## CASE STUDY:
-1. NEED STATEMENT: Automated missile launcher
-2. DESIGNERS: prithviraj.sk, Venugopal.k.p, Shivani.D, Anjali.C   
-3. CLIENTS: Manikanta Sir	
-4. USER: Manikanta Sir
+#  CASE STUDY:
+**1. NEED STATEMENT:** Automated missile launcher
 
-Questions such as!!This question helps the designer to
-What do u want the machine to do?|	
-
- ## IDENTIFY CLIENTS  OBJECTIVE
-
-What kind of material to be used?	
-What should be the weight of the machine?	
-What should be the dimensions of the machine?	
-What should be the target distance?	IDENTIFY CONSTRAINTS
-What should be the cost of the machine?	
-On what kind of land surfaces you want the machine to move?
-	
-
-
-##    ESTABLISH FUNCTIONS
-How many missiles should it launch?	
-How you want the machine to be controlled?	
-What are the additional features you would like to add?	
+**2. DESIGNERS:** prithviraj.sk, Venugopal.k.p, Shivani.D, Anjali.C  
  
-Following was the information obtained through basic research and customer interaction
-Observe from lit. survey	Requirements
-Based on models of other tank controls this should be safe and easy to use.	The  machine should be wireless controlled
-Based on the cost of others machines in market.	the machine to be manufactured within Rs.4000
-Based on the range of target of other machines 	the machine should launch a minimum distance of 8 feet
-General tanks won’t be able to move on all terrain	The machine should have chain wheels and should be all terrain movable.
-Based on the weight of other machines in market	The machine should be built with minimum weight
-General tanks fire in front tanks 	The machine should fire in and back directions.
+**3. CLIENTS:** Manikanta Sir	
+
+**4. USER:** Manikanta Sir
+
+|**Questions such as**|**This question helps the designer to What do u want the machine to do?**|	
+|-----------------|---------------------------------------------------------------------| 
+|What do u want the machine to do?|IDENTIFY'S CLIENTS  OBJECTIVE|
+| What kind of material to be used?|IDENTIFY'S CLIENTS  OBJECTIVE |	
+|What should be the weight of the machine?|IDENTIFY'S CLIENTS  OBJECTIVE |	
+|What should be the dimensions of the machine?	| IDENTIFY'S CLIENTS  OBJECTIVE|
+|What should be the target distance?|IDENTIFY'S CLIENTS  CONSTRAINTS|
+|What should be the cost of the machine?|IDENTIFY'S CLIENTS   CONSTRAINTS|	
+|On what kind of land surfaces you want the machine to move?|IDENTIFY'S CLIENTS FUNCTIONS|
+|How many missiles should it launch?|IDENTIFY'S CLIENTS FUNCTIONS|
+|How you want the machine to be controlled?|IDENTIFY'S CLIENTS FUNCTIONS|
+|What are the additional features you would like to add?|IDENTIFY'S CLIENTS FUNCTIONS|
+
+ 
+**Following was the information obtained through basic research and customer interaction**
+
+|Observe from lit. survey|Requirements|
+|------------------------|------------|
+|Based on models of other tank controls this should be safe and easy to use.|The  machine should be wireless controlled|
+|Based on the cost of others machines in market.|the machine to be manufactured within Rs.4000|
+|Based on the range of target of other machines| the machine should launch a minimum distance of 8 feet|
+|General tanks won’t be able to move on all terrain|The machine should have chain wheels and should be allterrain movable.|
+|Based on the weight of other machines in market|The machine should be built with minimum weight|
+|General tanks fire in front tanks |The machine should fire in and back directions.|
 
 ## 1.1 Prepare a list of design objective
 a. user friendly
@@ -44,15 +44,17 @@ c. should be precise in dimensions
 d. maintenance 
 
 ## 1.2 prioritize the identified design objectives 
-Priority among various objectives is set through a technique called pair wise comparison chart (pcc)
+**Priority among various objectives is set through a technique called pair wise comparison chart (pcc)**
 
-Goals	User friendly	Weight  	dimension	maintenance	Score
-User friendly	****	1	1	1	3
-Weight  	0	****	0	0	0
-dimensions	0	1	****	0	1
-maintenance	0	1	1	****	2
+|Goals|	User friendly|	Weight | 	dimension|	maintenance	|Score|
+|-----|--------------|---------|-----------------|----------------------|-----|
+|User friendly|	****|	1|	1|	1|	3 |
+|Weight  	|0	|****	|0	|0	| 0 |
+|dimensions	|0	|1	|****	|0	| 1|
+|maintenance	|0	|1	|1	|****	| 2  |
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows
+
+**Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows**
  
  ###  To design an automated missile launcher which should be user friendly and to should have minimum weight along with it precise in dimensions and manufactured with available materials.
 
