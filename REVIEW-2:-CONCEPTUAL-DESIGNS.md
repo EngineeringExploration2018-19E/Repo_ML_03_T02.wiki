@@ -76,6 +76,7 @@ Task 2.6: Complete the morphological chart by exploring the other means of alter
 Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
 Concept 1
 
+![img-20180921-wa0037 - copy - copy](https://user-images.githubusercontent.com/42526881/45899563-d0f52300-bdfa-11e8-983d-e60710747fce.jpg)
 
 
 
@@ -88,8 +89,7 @@ Concept 1
 Concept 2
 
 
-
-
+![img-20180921-wa0038](https://user-images.githubusercontent.com/42526881/45899564-d0f52300-bdfa-11e8-8085-9d7acb4b7017.jpg)
 
 
 
@@ -110,10 +110,9 @@ Concept 3
 
 
 
+
+
 Concept 4
-
-
-
 
 
 
