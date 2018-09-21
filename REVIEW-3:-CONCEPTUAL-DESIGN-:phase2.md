@@ -124,10 +124,10 @@
 |1) User friendly  | 6 |++|-|datum|+|
 |2) Maintanance       | 4 |+|-|datum| +| 
 |3) Dimensions      | 3 |0|0|datum|0|
-|4) weight|  1 |0|0|datum|0|
-|+ score||16|1|datum|10|
-|-score||0|-10|datum|0|
-|total||16|-9|datum|10|
+|4) weight|  1 |-1|0|datum|0|
+|+ score||16|0|datum|10|
+|-score||0|-11|datum|0|
+|total||16|-11|datum|10|
 
 
 ## the best concept selected is:- DESIGN IDEA 1
@@ -136,20 +136,20 @@
 
 |design idea no.|objectives| score given | justification|
 |---------------|----------|-------------|--------------|
-|1|Weightage|12| as the weight would be less as compared to  the datum because there is use of lesser parts as compared to datum|        
+|1|User friendly|12|it will be controlled by a mobile app  so it must be easy to control |        
 ||Maintainence |4| as there are very less parts ,hence the maintainence would be more easy|  
 ||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
-||User friendly|0| since the control board is an wireless module it would be same as datum|
-|2|Weightage|-6| since there is inclusion of hydraulics the weight would increase| 
+||weight|0| since most of the parts of the datum design are used in this hence weight would be same|
+|2|User friendly|-6|the controls get more complicated as compared to datum and the weight would be more as there is hydraulics included | 
 ||Maintainence|-4| the maintainence would be high especially of the hydraulics
 ||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
-||User friendly|1|since the control board is an wireless module it would have less controls as compared to datum|
-|3|Weightage|0|datum|
+||weight|-1|the  hydraulics would add on mo more weight so the weight would be more |
+|3|User friendly|0|datum|
 ||Maintainence|0|datum|
 ||Dimensions|0|datum|
-||User friendly|0|datum|
-|4|Weightage|6| weight would be less since tyres are used the weight of chained wheels are used |
+||weight|0|datum|
+|4|User friendly|6| it would be portable as weight is less in comparison to datum and controls get easier |
 ||Maintaince|4| the maintainance of chain wheels can be skipped and parts also reduces|
 ||Dimensions|0|as the dimensions are restricted the the size would be same as datum|
-||User friendly|0| since the control board is an wireless module it would be same as datum|
+||weight |0|since wheels are of tires hence weight would be less |
 
