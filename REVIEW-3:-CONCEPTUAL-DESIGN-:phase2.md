@@ -124,10 +124,10 @@
 |1) User friendly  | 6 |++|-|datum|+|
 |2) Maintanance       | 4 |+|-|datum| +| 
 |3) Dimensions      | 3 |0|0|datum|0|
-|4) weight|  1 |-1|0|datum|0|
-|+ score||16|0|datum|10|
+|4) weight|  1 |0|-|datum|+|
+|+ score||16|0|datum|11|
 |-score||0|-11|datum|0|
-|total||16|-11|datum|10|
+|total||16|-11|datum|11|
 
 
 ## the best concept selected is:- DESIGN IDEA 1
@@ -143,7 +143,7 @@
 |2|User friendly|-6|the controls get more complicated as compared to datum and the weight would be more as there is hydraulics included | 
 ||Maintainence|-4| the maintainence would be high especially of the hydraulics
 ||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
-||weight|-1|the  hydraulics would add on mo more weight so the weight would be more |
+||weight|-1|the  hydraulics would add on  more weight so the weight would be more |
 |3|User friendly|0|datum|
 ||Maintainence|0|datum|
 ||Dimensions|0|datum|
@@ -151,5 +151,5 @@
 |4|User friendly|6| it would be portable as weight is less in comparison to datum and controls get easier |
 ||Maintaince|4| the maintainance of chain wheels can be skipped and parts also reduces|
 ||Dimensions|0|as the dimensions are restricted the the size would be same as datum|
-||weight |0|since wheels are of tires hence weight would be less |
+||weight |1|since wheels are of tires hence weight would be less |
 
