@@ -162,7 +162,6 @@ how to make a military tank rc prototype
 
 Table 1.1
 SL.NO.}-COMPONENTS OR PARTS USED- MECHANISMS OR WORKING PRINCIPLE IDENTIFIE-LINKS
-
 -------|------------------------|-------------------------------------------|-----
        ELECTRICAL (E)-MECHANICAL(M)		
 1.	Arduino Uno-E	Microcontroller	https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno
