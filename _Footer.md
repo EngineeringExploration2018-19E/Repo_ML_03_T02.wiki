@@ -73,12 +73,15 @@ This site gives information on Missile guidance electronics assembly for . porta
 
 a: https://www.instructables.com/id/Wireless-Arduino-Controlled-Tank-nRF24L01/
 
+![](![1 1](https://user-images.githubusercontent.com/42526881/45889216-80230180-bddd-11e8-8aca-2897dded1544.jpg)
+
                                     fig1.1(picture of wireless Arduino controlled tank)
 
 This sites gives information on how to develop a tank  and control(majorly motion) it wireless Today I'll be showing you how to build an Arduino controlled tank and remote. The 3d printed parts of the tank (with the exception of the controller, track guide and tank cover) were designed by timmiclark and can be found
 
 b: https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer/
 
+ ![1 2](https://user-images.githubusercontent.com/42526881/45889221-85804c00-bddd-11e8-840c-9e20dc69c19a.jpg)
 
                                  fig1.2(picture of Bluetooth controlled wireless robot)
 
@@ -86,12 +89,16 @@ This site give the information on developing a tank which Is Bluetooth controlle
 for remote control over Bluetooth  have used this application Bluetooth Electronics
 
 c: https://www.instructables.com/id/arduino-bluetooth-tank/ 
+
+![1 3](https://user-images.githubusercontent.com/42526881/45889240-8e711d80-bddd-11e8-83f1-11acc45d2bc3.jpg)
+
                              
                                   fig1.3(picture of both  wireless and Arduino controlled tank.)
 
 This site gives information on  both  wireless and Arduino controlled tank. Building an Arduino Bluetooth tank to learn how to programming and how Bluetooth communication works between android smart phone and HC-06 or HC-05 Bluetooth module. The objective of the robotic arm are allow user to control and catch or pick up something that assisted by a ping sensor
 
 d: https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
+
 ![1 4](https://user-images.githubusercontent.com/42526881/45889109-3b976600-bddd-11e8-9c26-3d6131d6fb53.gif)
                                           fig1.4(picture of automated missile launcher)
 
@@ -199,7 +206,8 @@ At present there are no exact  existing  solutions for the given problem stateme
 a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_1_1?ie=UTF8&qid=1535374057&sr=8-1&keywords=remote+control+firing+tank
 
 
-                                               fig1.4(remote controlled toy tank)
+
+                                               fig1.5(remote controlled toy tank)
 
  Functional Remote Control Tank: Forward, Backward, Right And Left 
 
@@ -341,5 +349,22 @@ fig1.9(infrared -battling  tank)
 
  
 
+![1 1](https://user-images.githubusercontent.com/42526881/45889216-80230180-bddd-11e8-8aca-2897dded1544.jpg)
+![1 2](https://user-images.githubusercontent.com/42526881/45889221-85804c00-bddd-11e8-840c-9e20dc69c19a.jpg)
+
+
+![1 6](https://user-images.githubusercontent.com/42526881/45889278-a5177480-bddd-11e8-89a2-9b9d7b1836a1.png)
+![1 7](https://user-images.githubusercontent.com/42526881/45889304-b496bd80-bddd-11e8-9394-2e1f69a71a7a.png)
+![1 9](https://user-images.githubusercontent.com/42526881/45889305-b52f5400-bddd-11e8-81dc-f16134ee3ebb.jpg)
+![1 9](https://user-images.githubusercontent.com/42526881/45889306-b52f5400-bddd-11e8-9511-e4e25249df25.png)
+
+
+
+
+
+
+
+
+ ![1 3](https://user-images.githubusercontent.com/42526881/45889240-8e711d80-bddd-11e8-83f1-11acc45d2bc3.jpg) ![105](https://user-images.githubusercontent.com/42526881/45889266-9df06680-bddd-11e8-8369-a73442236a37.jpg) ![1 6](https://user-images.githubusercontent.com/42526881/45889278-a5177480-bddd-11e8-89a2-9b9d7b1836a1.png) ![1 7](https://user-images.githubusercontent.com/42526881/45889304-b496bd80-bddd-11e8-9394-2e1f69a71a7a.png) ![1 9](https://user-images.githubusercontent.com/42526881/45889305-b52f5400-bddd-11e8-81dc-f16134ee3ebb.jpg) ![1 9](https://user-images.githubusercontent.com/42526881/45889306-b52f5400-bddd-11e8-9511-e4e25249df25.png))
  
 
