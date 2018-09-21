@@ -1,8 +1,12 @@
 #                                          GATHERING PERTINENT INFORMATION 
 1.NEED STATEMENT: Automated Missile Launcher.
+
 2.DESIGNERS: Prithviraj.S.K , Venugopal.K.P, Shivani.D, Anjali.C   
+
 3.CLIENTS: Manikanta sir
+
 4.USERS: Manikanta sir
+
  
 ## Introduction:-
 In the military, vehicles such as trucks or tractor units can be used to transport or launch missiles (rockets with warheads), essentially a form of rocket artillery. Such a vehicle may transport one or multiple missiles. The missile vehicle may be a self-propelled unit or the missile holder/launcher may be on a trailer towed by a prime mover. They are used in the military forces of a number of countries in the world. Long missiles are commonly transported parallel to the ground on these vehicles, but elevated into an inclined or vertical position for launching. Missile vehicles include transporter erector launchers (TEL) and multiple rocket launchers (MRL) such as the Patriot missile system. Single or dual missile vehicles often transport their missiles uncovered. The missile batteries of multiple rocket launchers often hold their missiles inside tubular or rectangular canisters for each missile, from which the missiles or rockets can be launched (or fired, in other words). Many missile trucks use pneumatic (air-filled) tires, although they may be large and specialized for off road travel. However, some missile vehicles use tractor crawler drive similar to that of a tank.
@@ -10,41 +14,51 @@ In the military, vehicles such as trucks or tractor units can be used to transpo
 ## 1.Information sources searched:-
  ### A.)YouTube videos:-
 a: https://www.youtube.com/watch?v=eqMEbxcnRuw
-      This video shows us how to make a powerful shooting canon tank,
+
+  This video shows us how to make a powerful shooting canon tank,
   Which can be  controlled by a remote(wireless).
 
 b: https://www.youtube.com/watch?v=p0WhB5eBLdM
+
     This video tells  us about the developed technology related to tanks (M270) .The  M270  (Multiple Launch Rocket System) is a self-propelled multiple rocket launchers and  armoured, a type of rocket artillery. In addition to conventional rockets, the guided MLRS can also launch rockets or missiles like the MGM-140 ATACMS.
 
 c: https://www.youtube.com/watch?v=14YQ_b_qeVo
+
    This video shows about   homemade tank which is made of cardboard and it is controlled by syringes by maintaining pressures using water as a liquid.
 
 d: https://www.youtube.com/watch?v=2z43-fnWOHg
+
    This video shows about  presently going research on developing projects
 on tanks which are going to be developed for space research The main purpose of the game seems to be building a space fleet and fight/ally with the other factions. You build your ships piece by piece and the only know limit for the size of your ship is what your computer can handle.
 
 e: https://www.youtube.com/watch?v=0wbqrILaubA
+
    This video gives information about ping ball launcher to hit a target
 with accuracy, it is also made of easily available materials like pvc pipes ,dc motors etc.
 
 f: https://www.youtube.com/watch?v=87dd0elBw_E
+
    This video gives information about a ping pong ball launchers,
 fully  electrical and automatic. The material used is really simple and 
 easily available and here to dc motors are used to fire the balls.
  
 g: https://youtube.com/watch?v=pOWhB5eBLdM
+
   This video gives information on already available solution in the Indian army 
 for defence and safety of Indian borders.at present it is the best technology 
 which India has.  
 
 h: https://www.youtube.com/watch?v=7G-fMFgP15I
+
    This video gives information about newly developed Russian tank technology
 for defence and security. T-90AM "Breakthrough" - a modification of the T-90, on which work was started on the initiative of the Ural Transport Engineering Design Bureau in 2004 on OKR "Breakthrough-2." The export version of the modification of the tank under the name T-90MS.
 
 i: https://www.youtube.com/watch?v=84NiP-zxK18
+
   This video gives information about Russian robot tanks in action. Russian Uran-9 military robot undergoes tests in Moscow region. The vehicle is armed with machine-guns, cannons and anti-tank missile launchers.
 
 j: https://www.youtube.com/watch?v=KDxu5Efy824
+
    This video gives information on homemade automated missile launching tank 
 which is wireless controlled and it is also made from card board and D.C.Motors. 
 
