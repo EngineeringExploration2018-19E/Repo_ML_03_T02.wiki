@@ -15,14 +15,14 @@
 
 
 
-Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
+## Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
 
 |**Use case 1**:**Wirelesscontrol**|**Subfunctions list**: 1)***Transmitting signals & receiving signals***:Through wireless control we will send all the signals to the machine. Machine will receive the signals and performs its various functions.|
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**Use case 2**:**manual loading of missiles**|**Subfunctions List**:**1)manual loading of missiles**|
 |**Use case 3**:**launching of missiles**|**Subfunctions List**:1)***Sensing and locating target***: **Machine sensors will sense the target and locate the exact target**.2)***setting of barrel position***: **Next machine will set barrel and loading of missiles for the launching of the missiles.**3)***Launching***:** Launching the missiles.**|
 
- Task 2.4: List the inputs, outputs of the system and represent black box model 
+##  Task 2.4: List the inputs, outputs of the system and represent black box model 
 
 |Inputs|Outputs|
 |------|-------|
@@ -33,7 +33,7 @@ Task 2.3: Functional Structure (Write detailed system sub functions for each Use
 
 
 	
-Task 2.5: Write the glass box representation of the above system
+## Task 2.5: Write the glass box representation of the above system
 
 
 
@@ -54,7 +54,7 @@ Task 2.5: Write the glass box representation of the above system
 
 
 
-Task 2.6: Complete the morphological chart by exploring the other means of alternative 
+## Task 2.6: Complete the morphological chart by exploring the other means of alternative 
  achieving the subfunctions. (You are allowed to use internet to explore means)
 
 |Function|	Mean1|	Mean2	|Mean3|	Mean4|
@@ -73,11 +73,23 @@ Task 2.6: Complete the morphological chart by exploring the other means of alter
 
 
 
-Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
-Concept 1
+## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
+
+### Concept 1
 
 ![img-20180921-wa0037 - copy - copy](https://user-images.githubusercontent.com/42526881/45899563-d0f52300-bdfa-11e8-983d-e60710747fce.jpg)
 
+                                                         fig1.1(concept 1) 
+
+-wirelessly controlled by bluetooth module
+
+-storage in cylindrical tube
+
+-setting of barrel positon by linkage mechanism
+
+-sensing and locating of target by IR sensor
+
+-launching by roller mechanisms
 
 
 
@@ -85,11 +97,23 @@ Concept 1
 
 
 
-
-Concept 2
+### Concept 2
 
 
 ![img-20180921-wa0038](https://user-images.githubusercontent.com/42526881/45899564-d0f52300-bdfa-11e8-8085-9d7acb4b7017.jpg)
+  
+                                                      fig1.2(concept 2)
+
+
+-wirelessly controlled by wifi module
+
+-storage in cylindrical tube
+
+-setting of barrel positon by hydraulics mechanism
+
+-sensing and locating of target by accelerometer sensor
+
+-launching by spring mechanisms
 
 
 
@@ -98,7 +122,29 @@ Concept 2
 
 
 
-Concept 3
+
+
+
+### Concept 3
+
+
+
+
+
+
+![img-20180921-wa0040](https://user-images.githubusercontent.com/42526881/45899773-68f30c80-bdfb-11e8-80a6-510b2c10b038.jpg)
+
+                                                    fig1.3(concept 3)
+
+-wirelessly controlled by bluetooth module
+
+-storage in square box tube
+
+-setting of barrel positon by dc motor mechanism
+
+-sensing and locating of target by photodiode sensor
+
+-launching by spring  mechanisms
 
 
 
@@ -109,10 +155,23 @@ Concept 3
 
 
 
+### Concept 4
 
 
 
-Concept 4
+![img-20180921-wa0039](https://user-images.githubusercontent.com/42526881/45899772-685a7600-bdfb-11e8-8c0c-07e601d80841.jpg)
+
+
+                                                      fig1.4(concept4)
+-wirelessly controlled by wifi module
+
+-storage in cylindrical tube
+
+-setting of barrel positon by linkage mechanism
+
+-sensing and locating of target by IR sensor
+
+-launching by roller mechanisms
 
 
 
