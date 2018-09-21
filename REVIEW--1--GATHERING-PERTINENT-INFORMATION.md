@@ -196,12 +196,12 @@ SL.NO.}-COMPONENTS OR PARTS USED- MECHANISMS OR WORKING PRINCIPLE IDENTIFIE-LINK
 
 
 
-5. Direct solutions are available for the need statements:
+## 5. Direct solutions are available for the need statements:
 
 At present there are no exact  existing  solutions for the given problem statement but there are separate modules are available which can be combined to get the desired prototype.
 
  
-6.Available products:
+## 6.Available products:
 
 a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_1_1?ie=UTF8&qid=1535374057&sr=8-1&keywords=remote+control+firing+tank
 
@@ -277,13 +277,13 @@ e: https://www.amazon.in/POCO-DIVO-Infrared-Battling-Military/dp/B0777GCTZQ/ref=
 
 
 
-7. Calculate cost estimation for the existing solution. 
+## 7. Calculate cost estimation for the existing solution. 
 
    :-  Rs.5000
 
 
 
-References:
+### References:
 
 https://www.youtube.com
 
