@@ -5,7 +5,6 @@
 
 **3.CLIENTS:** Manikanta sir
 
-![](1.1.jpg)
 
 **4.USERS:** Manikanta sir
 
