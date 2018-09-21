@@ -1,4 +1,4 @@
-                                             #  CONCEPTUAL DESIGN     
+ #  CONCEPTUAL DESIGN     
 
  ## Task 2.1: For the chosen need statement, write the problem definition
   
@@ -17,11 +17,10 @@
 
 Task 2.3: Functional Structure (Write detailed system sub functions for each Usecase)
 
-|**Use case 1**:**Wireless control**|**Subfunctions list**: 1)***Transmitting signals & receiving signals***:Through wireless control we will send all the signals to the machine. Machine will receive the signals and performs its various functions.|
+|**Use case1**:**Wirelesscontrol**|**Subfunctions list**: 1)***Transmitting signals & receiving signals***:Through wireless control we will send all the signals to the machine. Machine will receive the signals and performs its various functions.|
 |-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**Use case 2**:manual loading of missiles|**Subfunctions List**:1)manual loading of missiles|
-
-|**Use case 3**:**launching of missiles**|**Subfunctions List**:1)***Sensing and locating target***: **Machine sensors will sense the target and locate the exact target*.2)*** setting of barrel position***: Next machine will set barrel and loading of missiles for the launching of the missiles.3)***Launching***: Launching the missiles.|
+|**Use case 2**:**manual loading of missiles**|**Subfunctions List**:**1)manual loading of missiles**|
+|**Use case 3**:**launching of missiles**|**Subfunctions List**:1)***Sensing and locating target***: **Machine sensors will sense the target and locate the exact target**.2)***setting of barrel position***: **Next machine will set barrel and loading of missiles for the launching of the missiles.**3)***Launching***:** Launching the missiles.**|
 
  Task 2.4: List the inputs, outputs of the system and represent black box model 
 
