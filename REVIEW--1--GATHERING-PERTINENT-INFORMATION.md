@@ -165,20 +165,13 @@ Table 1.1
 |SL.NO.} | COMPONENTS OR PARTS USED | MECHANISMS OR WORKING PRINCIPLE IDENTIFIED | LINKS|
 |--------|--------------------------|--------------------------------------------|------|
 |1.|	Arduino Uno-E|	Microcontroller|https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno|
-
-2.	D.C. Motors-12V-EM	Converts electrical energy into mechanical energy	https://www.electrical4u.com/working-or-operating-principle-of-dc-motor/
-
-3.	Servo motor-EM	Servomechanism	https://circuitdigest.com/article/servo-motor-basics
-
-4.	Bluetooth module-E	Master slave communication	http://www.answers.com/Q/What_is_the_working_principle_of_Bluetooth
-
-5.	Ultrasonic sensor-E	Ultrasonic principle	https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm
-
-6.	Acrylic sheet-M	Support	http://www.acrylicsindia.com/products/acrylicsheets.htm
-
-7.	Breadboard-E		https://in.zapmetasearch.com/ws?q=breadboard%20specification&de=c&asid=in_ba_gc1_04
-
-8.	Wires	Assorted	
+|2.|	D.C. Motors-12V-EM|	Converts electrical energy into mechanical energy|https://www.electrical4u.com/working-or-operating-principle-of-dc-motor/|
+|3.|	Servo motor-EM||https://circuitdigest.com/article/servo-motor-basics|
+|4.|	Bluetooth module-E|Master slave communication|http://www.answers.com/Q/What_is_the_working_principle_of_Bluetooth|
+|5.|	Ultrasonic sensor-E|Ultrasonic principle|https://www.microsonic.de/en/support/ultrasonictechnology/principle.htm|
+|6.|Acrylic sheet-M|Support|	http://www.acrylicsindia.com/products/acrylicsheets.htm|
+|7.|Breadboard-E|connections|https://in.zapmetasearch.com/ws?q=breadboard%20specification&de=c&asid=in_ba_gc1_04|
+|8.|Wires|Assorted|	|
 
 
 4. Components & sub-components needed for  project :
