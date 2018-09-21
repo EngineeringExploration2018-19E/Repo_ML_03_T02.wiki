@@ -1,6 +1,6 @@
-CONCEPTUAL DESIGN (CONTD....)
+### CONCEPTUAL DESIGN (CONTD....)
 
-DESIGN IDEA: 1
+## DESIGN IDEA: 1
 
 ![img-20180921-wa0037 - copy - copy](https://user-images.githubusercontent.com/42526881/45899563-d0f52300-bdfa-11e8-983d-e60710747fce.jpg)
 
@@ -22,7 +22,7 @@ DESIGN IDEA: 1
 
 
 
-DESIGN IDEA: 2
+## DESIGN IDEA: 2
 
 
 ![img-20180921-wa0038](https://user-images.githubusercontent.com/42526881/45899564-d0f52300-bdfa-11e8-8085-9d7acb4b7017.jpg)
@@ -50,7 +50,7 @@ DESIGN IDEA: 2
 
 
 
-DESIGN IDEA: 3
+## DESIGN IDEA: 3
 
 
 
@@ -77,7 +77,7 @@ DESIGN IDEA: 3
 
 
 
-DESIGN IDEA: 4
+## DESIGN IDEA: 4
 
 
 
@@ -102,7 +102,7 @@ DESIGN IDEA: 4
 
 
 
-Below are the idetified and prioritised objectives :-
+## Below are the idetified and prioritised objectives :-
 
 1) User friendly
 2) Maintanance
@@ -119,34 +119,37 @@ Below are the idetified and prioritised objectives :-
 
 
 ## PUGH chart
-|objectives |design idea 1|design idea 2|design idea 3| design idea 4|
-|-----------|-------------|-------------|-------------|--------------|
-|1) User friendly  | 6 ||datum|
-|2) Maintanance       | 4 ||datum|  
-|3) Dimensions      | 3 ||datum|
-|4) weight|  1 ||datum|
-|+ score|||||
-|-score|||||
-|total|||||
+|objectives |score|design idea 1|design idea 2|design idea 3| design idea 4|
+|-----------|-----|-------------|-------------|-------------|--------------|
+|1) User friendly  | 6 |++|-|datum|+|
+|2) Maintanance       | 4 |+|-|datum| +| 
+|3) Dimensions      | 3 |0|0|datum|0|
+|4) weight|  1 |0|0|datum|0|
+|+ score||16|1|datum|10|
+|-score||0|-10|datum|0|
+|total||16|-9|datum|10|
 
 
-the best concept selected is
+## the best concept selected is:- DESIGN IDEA 1
 
 
 
 |design idea no.|objectives| score given | justification|
 |---------------|----------|-------------|--------------|
-||||          
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-
+|1|Weightage|12| as the weight would be less as compared to  the datum because there is use of lesser parts as compared to datum|        
+||Maintainence |4| as there are very less parts ,hence the maintainence would be more easy|  
+||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
+||User friendly|0| since the control board is an wireless module it would be same as datum|
+|2|Weightage|-6| since there is inclusion of hydraulics the weight would increase| 
+||Maintainence|-4| the maintainence would be high especially of the hydraulics
+||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
+||User friendly|1|since the control board is an wireless module it would have less controls as compared to datum|
+|3|Weightage|0|datum|
+||Maintainence|0|datum|
+||Dimensions|0|datum|
+||User friendly|0|datum|
+|4|Weightage|6| weight would be less since tyres are used the weight of chained wheels are used |
+||Maintaince|4| the maintainance of chain wheels can be skipped and parts also reduces|
+||Dimensions|0|as the dimensions are restricted the the size would be same as datum|
+||User friendly|0| since the control board is an wireless module it would be same as datum|
 
