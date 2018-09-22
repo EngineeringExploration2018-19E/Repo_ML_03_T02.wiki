@@ -24,23 +24,23 @@
 
 ## STEP:4 
 
-**Subsystem:1:-** Wireless controlling
+Subsystem:1 Wireless controlling
 
-**1)**transmitting an receiving signals
+1)transmitting an receiving signals
 
 
-**Subsystem:2:-** Loading of the missiles
+Subsystem:2:- Loading of the missiles
 
 1)loading and storing of misssiles
 
 
 
 
-**Subsystem:3:-**Launching of the missiles
+Subsystem:3:-Launching of the missiles
 
 
-**1)**sensing and locating of missiles
+1)sensing and locating of missiles
 
-**2)**setting of barrel position
+2)setting of barrel position
 
-**3)**launching od missiles
+3)launching od missiles
