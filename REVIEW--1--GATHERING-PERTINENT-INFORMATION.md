@@ -73,11 +73,15 @@ This site gives information on Missile guidance electronics assembly for . porta
 
 a: https://www.instructables.com/id/Wireless-Arduino-Controlled-Tank-nRF24L01/
 
+![1 11](https://user-images.githubusercontent.com/42526881/45912209-4680e380-be3b-11e8-85b5-2c277a6106d3.jpg)
+
                                     fig1.1(picture of wireless Arduino controlled tank)
 
 This sites gives information on how to develop a tank  and control(majorly motion) it wireless Today I'll be showing you how to build an Arduino controlled tank and remote. The 3d printed parts of the tank (with the exception of the controller, track guide and tank cover) were designed by timmiclark and can be found
 
 b: https://www.instructables.com/id/Bluetooth-Controlled-Robot-With-Spy-Wireless-Camer/
+
+![1 22](https://user-images.githubusercontent.com/42526881/45912210-47197a00-be3b-11e8-843c-a37a81253c46.jpg)
 
 
                                  fig1.2(picture of Bluetooth controlled wireless robot)
@@ -86,12 +90,17 @@ This site give the information on developing a tank which Is Bluetooth controlle
 for remote control over Bluetooth  have used this application Bluetooth Electronics
 
 c: https://www.instructables.com/id/arduino-bluetooth-tank/ 
+
+![1 33](https://user-images.githubusercontent.com/42526881/45912211-47197a00-be3b-11e8-915a-93079e77dc3a.jpg)
                              
                                   fig1.3(picture of both  wireless and Arduino controlled tank.)
 
 This site gives information on  both  wireless and Arduino controlled tank. Building an Arduino Bluetooth tank to learn how to programming and how Bluetooth communication works between android smart phone and HC-06 or HC-05 Bluetooth module. The objective of the robotic arm are allow user to control and catch or pick up something that assisted by a ping sensor
 
 d: https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
+
+
+![1 44](https://user-images.githubusercontent.com/42526881/45912212-47b21080-be3b-11e8-8199-7df174b8d591.gif)
 
                                           fig1.4(picture of automated missile launcher)
 
@@ -199,7 +208,10 @@ At present there are no exact  existing  solutions for the given problem stateme
 a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_1_1?ie=UTF8&qid=1535374057&sr=8-1&keywords=remote+control+firing+tank
 
 
-                                               fig1.4(remote controlled toy tank)
+![1 55](https://user-images.githubusercontent.com/42526881/45912213-47b21080-be3b-11e8-9721-6a7930b307c4.jpg)
+
+
+                                               fig1.5(remote controlled toy tank)
 
  Functional Remote Control Tank: Forward, Backward, Right And Left 
 
@@ -212,6 +224,8 @@ a: https://www.amazon.in/Toyshine-Remote-Control-Tank-Size/dp/B01CVL1MP2/ref=sr_
 
 
 b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_1_3?ie=UTF8&qid=1535374057&sr=8-3&keywords=remote+control+firing+tank
+
+![1 66](https://user-images.githubusercontent.com/42526881/45912214-484aa700-be3b-11e8-942b-68ff9dc19fc8.png)
 
                                  fig1.6(wireless remote controlled tank)
 
@@ -230,6 +244,8 @@ b: https://www.amazon.in/Fantasy-India-Remote-Control-Tank/dp/B0725YPZBL/ref=sr_
 
 c: https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/ref=sr_1_4?ie=UTF8&qid=1535374057&sr=8-4&keywords=remote+control+firing+tank
 
+![1 77](https://user-images.githubusercontent.com/42526881/45912215-48e33d80-be3b-11e8-9f69-5d3c26e2dec6.png)
+
 
                                         fig1.7(infrared remote control tanks)
 
@@ -242,6 +258,8 @@ c: https://www.amazon.in/Battling-Infrared-Remote-Control-Battle/dp/B0096EGFGO/r
  
 
 d: https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613.html?spm=a2700.7724838.2017115.2.5966bd1fyw2oDO&s=p
+
+![1 99](https://user-images.githubusercontent.com/42526881/45912216-48e33d80-be3b-11e8-8473-d759b5dce97f.jpg)
 
 
 
@@ -256,6 +274,17 @@ d: https://www.alibaba.com/product-detail/Real-time-wifi-tank-rc-car_60776536613
 •	Controlled by your iPod touch/iPhone device/iPad tablet.
 
 e: https://www.amazon.in/POCO-DIVO-Infrared-Battling-Military/dp/B0777GCTZQ/ref=pd_rhf_se_s_cp_0_1?_encoding=UTF8&pd_rd_i=B0777GCTZQ&pd_rd_r=JXJKJ6BECTZG6H4G1C31&pd_rd_w=tSrqC&pd_rd_wg=4v3ZP&psc=1&refRID=JXJKJ6BECTZG6H4G1C31
+
+
+
+![1 9](https://user-images.githubusercontent.com/42526881/45912208-4680e380-be3b-11e8-925d-c14a8e517b59.png)
+
+
+
+
+
+
+
 
 
                                             fig1.9(infrared -battling  tank)
