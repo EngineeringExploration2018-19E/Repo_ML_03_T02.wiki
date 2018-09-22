@@ -71,10 +71,10 @@
 
 |Function|	Mean1|	Mean2	|Mean3|	Mean4|
 |--------|-----------|----------|-----|------|
-|1.transmitting and receiving signals|Bluetooth module|	Wi-Fi connection|	Electric Imp|	nRF24L01 wireless modules|
-|2.storing of missiles |	cylindrical	|square|	octagonal|heptagonal|
+|1.transmitting and receiving signals| wireless modules| wired connections 	|electrical imp	|	antenna  modules|
+|2.storing of missiles |	cylindrical	|square|octagonal|heptagonal|
 |3.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
-|4.setting of barrel positions|hydraulics|linkage|pulley and motor|dc motor|
+|4.setting of barrel positions|hydraulics|linkage|pulley and motor| motor|
 |5.Missile launching |	Roller mechanism |Spring mechanism|Retractable pen mechanism|CombustionExplosive gas mechanism|
 
 
