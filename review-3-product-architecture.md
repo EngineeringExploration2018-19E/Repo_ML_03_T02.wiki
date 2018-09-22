@@ -1,14 +1,14 @@
 # PRODUCT ARCHITECTURE
 
 
-STEP:1 Creation of functional structure
+## STEP:1 Creation of functional structure
 
 
 
 
 
 
-STEP: 2 Clustering of associated functions and subfunctions into module chunks 
+## STEP: 2 Clustering of associated functions and subfunctions into module chunks 
 
 
 
@@ -16,31 +16,31 @@ STEP: 2 Clustering of associated functions and subfunctions into module chunks
 
 
 
-STEP:3 Component hierarchy
+## STEP:3 Component hierarchy
 
 
 
 
 
-STEP:4 
+## STEP:4 
 
-Subsystem:1:-
+**Subsystem:1:-** Wireless controlling
 
-1)
-
-
-Subsystem:2:-
-
-1)
+**1)**transmitting an receiving signals
 
 
+**Subsystem:2:-** Loading of the missiles
+
+1)loading and storing of misssiles
 
 
-Subsystem:3:-
 
 
-1)
+**Subsystem:3:-**Launching of the missiles
 
-2)
 
-3)
+**1)**sensing and locating of missiles
+
+**2)**setting of barrel position
+
+**3)**launching od missiles
