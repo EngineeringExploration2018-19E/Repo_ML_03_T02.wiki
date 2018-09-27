@@ -57,7 +57,6 @@
 
 
 
-![img-20180921-wa0040](https://user-images.githubusercontent.com/42526881/45899773-68f30c80-bdfb-11e8-80a6-510b2c10b038.jpg)
 
                                                     fig1.3(concept 3)
 
@@ -81,7 +80,7 @@
 
 
 
-![img-20180921-wa0039](https://user-images.githubusercontent.com/42526881/45899772-685a7600-bdfb-11e8-8c0c-07e601d80841.jpg)
+
 
 
                                                       fig1.4(concept4)
