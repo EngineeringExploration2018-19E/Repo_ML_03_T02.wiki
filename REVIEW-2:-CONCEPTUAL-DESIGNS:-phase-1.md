@@ -140,6 +140,8 @@
 ### Concept 3
 
 
+![model 3 2](https://user-images.githubusercontent.com/42540912/46125144-71a57180-c245-11e8-89bd-82c7c63b4eee.jpg)
+
 
 
 
@@ -170,7 +172,7 @@
 
 
 
-
+![model 4 2](https://user-images.githubusercontent.com/42540912/46125146-723e0800-c245-11e8-927d-08801af31783.jpg)
 
 
                                                       fig1.4(concept4)
