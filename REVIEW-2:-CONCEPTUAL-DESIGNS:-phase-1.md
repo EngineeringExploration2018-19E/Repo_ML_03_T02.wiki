@@ -44,6 +44,7 @@
 ## Task 2.5: Write the glass box representation of the above system
 
 
+![screenshot 4](https://user-images.githubusercontent.com/42540912/46241387-7188ab80-c3d6-11e8-9ac2-839c37871f19.png)
 
 	
 
@@ -72,6 +73,7 @@
 |Function|	Mean1|	Mean2	|Mean3|	Mean4|
 |--------|-----------|----------|-----|------|
 |1.transmitting and receiving signals| wireless modules| wired connections 	|electrical imp	|	antenna  modules|
+|2.Motion of the launcher|Tyres    |Caterpiller track  | Chained wheels         | Solid rubber track |
 |2.storing of missiles |	cylindrical	|square|octagonal|heptagonal|
 |3.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
 |4.setting of barrel positions|hydraulics|linkage|pulley and motor| motor|
