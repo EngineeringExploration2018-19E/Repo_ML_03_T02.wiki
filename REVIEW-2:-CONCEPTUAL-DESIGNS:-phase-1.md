@@ -43,7 +43,7 @@
 	
 ## Task 2.5: Write the glass box representation of the above system
 
-![screenshot_20180922-003213](https://user-images.githubusercontent.com/42526881/45901183-bb362c80-bdff-11e8-8b1e-884183233f91.png)
+
 
 	
 
