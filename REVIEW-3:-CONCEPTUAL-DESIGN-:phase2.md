@@ -16,6 +16,8 @@
 
 -launching by roller mechanisms
 
+-Motion of the launcher by the use of caterpiller tracks
+
 
 
 
@@ -39,6 +41,8 @@
 -sensing and locating of target by accelerometer sensor
 
 -launching by spring mechanisms
+
+-Motion of the launcher by the use of the solid rubber tracks
 
 
 
@@ -72,6 +76,8 @@
 
 -launching by spring  mechanisms
 
+-Motion of the launcher by the use of the chained wheels
+
 
 
 
@@ -95,6 +101,8 @@
 -sensing and locating of target by IR sensor
 
 -launching by roller mechanisms
+
+-Motion of the launcher by the use of tyres
 
 
 
