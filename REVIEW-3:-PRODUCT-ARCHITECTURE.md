@@ -27,7 +27,7 @@
 ## STEP:3 Component hierarchy
 
 
-
+![screenshot 12](https://user-images.githubusercontent.com/42540912/46261216-eca0ad80-c50d-11e8-8863-6a4046faf0f1.png)
 
 
 
