@@ -35,7 +35,7 @@
 |3.controls|	3.various functions|
 
 
-![screenshot_20180922-003206](https://user-images.githubusercontent.com/42526881/45901182-ba9d9600-bdff-11e8-94ff-57b98906a78a.png)
+
 
 
 
