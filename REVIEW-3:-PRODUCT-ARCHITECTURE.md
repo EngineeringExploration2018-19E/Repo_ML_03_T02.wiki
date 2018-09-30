@@ -53,4 +53,4 @@
 
 2)setting of barrel position
 
-3)launching od missiles
+3)launching of missiles
