@@ -180,7 +180,6 @@
 
 
 
-![model 4 2](https://user-images.githubusercontent.com/42540912/46125146-723e0800-c245-11e8-927d-08801af31783.jpg)
 
 
                                                       fig1.4(concept4)
