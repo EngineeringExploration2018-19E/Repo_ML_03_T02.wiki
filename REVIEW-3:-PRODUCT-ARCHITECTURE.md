@@ -59,6 +59,6 @@
 
 
 
-##step 4: Geometric Layout
+#step 4: Geometric Layout
 
 ![layout2](https://user-images.githubusercontent.com/42601177/46579547-d923a400-ca31-11e8-8092-c47b5fac8e94.jpg)
