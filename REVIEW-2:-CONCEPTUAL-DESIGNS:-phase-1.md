@@ -146,7 +146,7 @@
 ### Concept 3
 
 
-![model 3 2](https://user-images.githubusercontent.com/42540912/46125144-71a57180-c245-11e8-89bd-82c7c63b4eee.jpg)
+
 
 
 
