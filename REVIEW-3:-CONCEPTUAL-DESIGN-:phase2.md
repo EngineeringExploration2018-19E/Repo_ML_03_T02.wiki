@@ -75,7 +75,7 @@
 
 -sensing and locating of target by photodiode sensor
 
--launching by spring  mechanisms
+-launching by pulley and motor mechanisms
 
 -Motion of the launcher by the use of the chained wheels
 
@@ -101,7 +101,7 @@
 
 -sensing and locating of target by IR sensor
 
--launching by roller mechanisms
+-launching by spring and roller mechanisms
 
 -Motion of the launcher by the use of tyres
 
