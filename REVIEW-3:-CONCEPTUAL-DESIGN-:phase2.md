@@ -58,7 +58,8 @@
 
 
 
-![model 3 2](https://user-images.githubusercontent.com/42540912/46125264-f6908b00-c245-11e8-8df0-782407e28268.jpg)
+![con3](https://user-images.githubusercontent.com/42601177/46579447-9eb90780-ca2f-11e8-84fe-e1f912c0c1bb.jpg)
+
 
 
 
@@ -88,7 +89,7 @@
 
 
 
-![model 4 2](https://user-images.githubusercontent.com/42540912/46125265-f6908b00-c245-11e8-97d9-3f3bf5baa93a.jpg)
+![con4](https://user-images.githubusercontent.com/42601177/46579424-09b60e80-ca2f-11e8-9d7a-f552cc741811.jpg)
 
 
                                                       fig1.4(concept4)
