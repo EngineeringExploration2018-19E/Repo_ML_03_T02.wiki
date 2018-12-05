@@ -16,6 +16,7 @@
 
 ## STEP: 2 Clustering of associated functions and subfunctions into module chunks 
 
+![screenshot 49](https://user-images.githubusercontent.com/42540912/49501261-7404f700-f898-11e8-8921-a60c0806b76d.png)
 
 
 
