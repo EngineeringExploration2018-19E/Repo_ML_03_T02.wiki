@@ -3,6 +3,7 @@
 
 ## STEP:1 Creation of functional structure
 
+![screenshot 45](https://user-images.githubusercontent.com/42540912/49501045-0b1d7f00-f898-11e8-8fca-24210ea582ec.png)
 
 
 
