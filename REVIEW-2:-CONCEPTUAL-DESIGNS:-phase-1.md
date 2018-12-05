@@ -74,10 +74,10 @@
 |--------|-----------|----------|-----|------|
 |1.transmitting and receiving signals| wireless modules| wired connections 	|electrical imp	|	antenna  modules|
 |2.Motion of the launcher|Tyres    |Caterpiller track  | Chained wheels         | Solid rubber track |
-|2.storing of missiles |	cylindrical	|square|octagonal|heptagonal|
-|3.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
-|4.setting of barrel positions|hydraulics|linkage|pulley and motor| motor|
-|5.Missile launching |	Roller mechanism |Spring mechanism|Catapult mechanism|CombustionExplosive gas mechanism|
+|3.storing of missiles |	cylindrical	|square|octagonal|heptagonal|
+|4.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
+|5.setting of barrel positions|hydraulics|linkage|pulley and motor| motor|
+|6.Missile launching |	Roller mechanism |Spring mechanism|Catapult mechanism|CombustionExplosive gas mechanism|
 
 
  
