@@ -5,7 +5,7 @@
 
 
 
-![screenshot 10](https://user-images.githubusercontent.com/42540912/46260659-87958980-c506-11e8-82b5-3c30ad748581.png)
+
 
 
 
@@ -19,15 +19,13 @@
 
 
 
-![screenshot 14](https://user-images.githubusercontent.com/42540912/46261195-b19e7a00-c50d-11e8-8956-b017e7b932a2.png)
+
 
 
 
 
 ## STEP:3 Component hierarchy
 
-
-![screenshot 12](https://user-images.githubusercontent.com/42540912/46261216-eca0ad80-c50d-11e8-8863-6a4046faf0f1.png)
 
 
 
