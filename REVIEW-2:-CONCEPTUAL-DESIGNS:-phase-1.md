@@ -77,7 +77,7 @@
 |2.storing of missiles |	cylindrical	|square|octagonal|heptagonal|
 |3.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
 |4.setting of barrel positions|hydraulics|linkage|pulley and motor| motor|
-|5.Missile launching |	Roller mechanism |Spring mechanism|Retractable pen mechanism|CombustionExplosive gas mechanism|
+|5.Missile launching |	Roller mechanism |Spring mechanism|Catapult mechanism|CombustionExplosive gas mechanism|
 
 
  
@@ -91,7 +91,7 @@
 
 ### Concept 1
 
-![img-20180921-wa0037 - copy - copy](https://user-images.githubusercontent.com/42526881/45899563-d0f52300-bdfa-11e8-983d-e60710747fce.jpg)
+
 
                                                          fig1.1(concept 1) 
 
@@ -103,9 +103,9 @@
 
 -sensing and locating of target by IR sensor
 
--launching by roller mechanisms
+-launching by Catapult mechanisms
 
--Motion of launcher by the use of caterpiller tracks
+-Motion of launcher by the use of Tyres
 
 
 
