@@ -12,7 +12,6 @@
 
 ## Task 2.2: Write Use case diagram to represent the above system.
 ![screenshot 42](https://user-images.githubusercontent.com/42540912/49491863-e74c4000-f87b-11e8-8055-01a7ff65acb1.png)
-![screenshot_20180922-003152](https://user-images.githubusercontent.com/42526881/45901181-ba04ff80-bdff-11e8-8351-dc53c03393e8.png)
 
 
 
@@ -44,50 +43,6 @@
 ## Task 2.5: Write the glass box representation of the above system
 
 
-![screenshot 4](https://user-images.githubusercontent.com/42540912/46241387-7188ab80-c3d6-11e8-9ac2-839c37871f19.png)
-
-	
-
-
-
-
-
-
-
-
-
-                                                                                                                                     
-                                                                                                                  	
-                                                                                                                                           
-	
-
-
-
-
-
-
-
-## Task 2.6: Complete the morphological chart by exploring the other means of alternative 
- achieving the subfunctions. (You are allowed to use internet to explore means)
-
-|Function|	Mean1|	Mean2	|Mean3|	Mean4|
-|--------|-----------|----------|-----|------|
-|1.transmitting and receiving signals| wireless modules| wired connections 	|electrical imp	|	antenna  modules|
-|2.Motion of the launcher|Tyres    |Caterpiller track  | Chained wheels         | Solid rubber track |
-|3.storing of missiles |	cylindrical	|square|octagonal|heptagonal|
-|4.sensonig|IR sensors |magnetometers,acoustics &cameras|photodiodes| accelerometer|
-|5.setting of barrel positions|hydraulics|linkage|pulley and motor| motor|
-|6.Missile launching |	Roller mechanism |Spring mechanism|Catapult mechanism|CombustionExplosive gas mechanism|
-
-
- 
-
-
-
-
-
-
-## Task 2.7: In the above table draw the selection path showing the concepts draw the four conceptual models below.
 
 ### Concept 1
 
