@@ -39,7 +39,7 @@
 
 1)transmitting an receiving signals
 
-2)Motion of the launcher
+2) Controlling motion of the launcher and launching system
 
 
 ### Subsystem:2:- Loading of the missiles
