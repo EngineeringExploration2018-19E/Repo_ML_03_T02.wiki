@@ -2,7 +2,6 @@
 
 ## DESIGN IDEA: 1
 
-![img-20180921-wa0037 - copy - copy](https://user-images.githubusercontent.com/42526881/45899563-d0f52300-bdfa-11e8-983d-e60710747fce.jpg)
 
                                                          fig1.1(concept 1) 
 
@@ -10,13 +9,13 @@
 
 -storage in cylindrical tube
 
--setting of barrel positon by linkage mechanism
+-setting of barrel positon by stationary position (no mechanism)
 
 -sensing and locating of target by IR sensor
 
--launching by roller mechanisms
+-launching by Catapult mechanisms
 
--Motion of the launcher by the use of caterpiller tracks
+-Motion of the launcher by the use of Tyres
 
 
 
@@ -146,10 +145,10 @@
 
 |design idea no.|objectives| score given | justification|
 |---------------|----------|-------------|--------------|
-|1|User friendly|12|it will be controlled by a mobile app  so it must be easy to control |        
+|1|User friendly|12|it will be controlled by a mobile app(bluetooth controlled)  so it must be easy to control |        
 ||Maintainence |4| as there are very less parts ,hence the maintainence would be more easy|  
 ||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
-||weight|0| since most of the parts of the datum design are used in this hence weight would be same|
+||weight|0| compare to datum materials used in this model are less so weight would be less|
 |2|User friendly|-6|the controls get more complicated as compared to datum and the weight would be more as there is hydraulics included | 
 ||Maintainence|-4| the maintainence would be high especially of the hydraulics
 ||Dimensions|0| as the dimensions are restricted the the size would be same as datum|
