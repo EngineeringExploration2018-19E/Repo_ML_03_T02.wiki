@@ -99,7 +99,7 @@
 
 -storage in cylindrical tube
 
--setting of barrel positon by linkage mechanism
+-setting of barrel positon by stationary position (no mechanism)
 
 -sensing and locating of target by IR sensor
 
