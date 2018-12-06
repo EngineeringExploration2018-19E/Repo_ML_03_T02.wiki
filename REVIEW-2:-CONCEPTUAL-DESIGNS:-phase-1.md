@@ -55,10 +55,9 @@
 |3.Sensing|IR sensors|MagnetometerAcoustics& cameras|Photodiodes|accelerometer|
 |4.Setting of barrel position|Hydraulics|Linkage|Pulley and motor|DC motor|
 |5.Missile launching |Roller mechanism|Spring mechanism|Catapultmechanism|Combustion Explosive gasmechanism|
+|6.Motion of launcher|Tyres|Caterpillar tracks|Chained wheeels|Solid rubber tracks|
 
-|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|--------|------|------|------|------|
-|1.Trasmitting &Receiving signals |Bleutooth module|Wi-Fi module|Electric Imp||
+
 ### Concept 1
 ![concept1 - copy](https://user-images.githubusercontent.com/42540912/49565094-0a462500-f94c-11e8-8298-49a93e964c24.jpg)
 
