@@ -6,7 +6,7 @@
 
 
 3. Electronic circuit diagram:
- 
+ ![sprint 2 circuit](https://user-images.githubusercontent.com/42540912/49573949-3de17900-f965-11e8-9a81-a5c75328c7b9.jpg)
 
 
 
