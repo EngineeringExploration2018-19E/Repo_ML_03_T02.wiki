@@ -2,7 +2,8 @@
 ## 1. SUBSYSTEMS IDENTIFIED: Motion.
  ## DRAWING:
 2. Drawing of the subsystem:
- 
+ ![sprint 2](https://user-images.githubusercontent.com/42540912/49573887-1f7b7d80-f965-11e8-9c83-f95fd181d6f3.jpg)
+
 
 3. Electronic circuit diagram:
  
