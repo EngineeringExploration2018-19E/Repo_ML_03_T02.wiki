@@ -7,17 +7,13 @@
 DRAWING:
 
 3. Drawing of the subsystem:
- ![sprint 1](https://user-images.githubusercontent.com/42540912/49567403-9dcf2400-f953-11e8-8a78-336ccb306611.jpg)
+ 
 
 4.Electronic circuit diagram
   :![sprint 1 circuit](https://user-images.githubusercontent.com/42540912/49567587-32398680-f954-11e8-9396-27d5ce62c662.jpg)
 
 
 5. Extended flow chart:
-
-![screenshot 55](https://user-images.githubusercontent.com/42540912/49569939-5351a580-f95b-11e8-938e-5d28c9b4f5a5.png)
-
-
 
 
 
