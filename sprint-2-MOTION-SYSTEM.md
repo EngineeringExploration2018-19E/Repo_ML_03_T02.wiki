@@ -25,19 +25,5 @@
 
 
 
-
-
-5.Bill of materials(BOM) for sprint 3 :
-SL.NO	PART NAME	MATERIAL WITH
-WHICH THE PART
-IS MADE OF	DISCRICPTION
-ABOUT THE
-PART	QUANTITY 
-REQUIRED	FABRICACTION
-PROCESS IF NEEDED
-1.	DC motor	        …………..	9V, 3000rmp	2	            …………..
-2.	Wheel	Plastic rim with rubber circular ends	7cm in diameter	4	           …………….
-3.	Clamps	Mild steel	It is a u-clamp of no 2	4	                  ……..
-4.	Acrylic sheet	Polymethyl methacrylate (PMMA)	It is a 4 mm acrylic sheet of 35*25cm area for base support	1	The sheet needs holes on 4 corners and at the center for linking the supporting rod and the base 
-	
+![screenshot 62](https://user-images.githubusercontent.com/42540912/49574843-4d61c180-f967-11e8-9bde-c93f520268d0.png)
 
