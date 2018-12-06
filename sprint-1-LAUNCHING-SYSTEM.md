@@ -1,4 +1,4 @@
-#SPRINT-1
+## SPRINT-1
 ##1.SUBSYSTEMS IDENTIFIED: Launching of missiles
 
 ##A)NEXT SUBSYSTEM IDENTIFIED: Motion system
