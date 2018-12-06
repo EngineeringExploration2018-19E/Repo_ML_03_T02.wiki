@@ -1,6 +1,6 @@
 # MOTION SYSTEM
-1. SUBSYSTEMS IDENTIFIED: Motion.
-DRAWING:
+## 1. SUBSYSTEMS IDENTIFIED: Motion.
+ ## DRAWING:
 2. Drawing of the subsystem:
  
 
