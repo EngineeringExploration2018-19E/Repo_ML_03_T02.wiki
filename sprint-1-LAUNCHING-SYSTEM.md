@@ -15,6 +15,7 @@ DRAWING:
 
 5. Extended flow chart:
 
+![screenshot 55](https://user-images.githubusercontent.com/42540912/49569939-5351a580-f95b-11e8-938e-5d28c9b4f5a5.png)
 
 
 
