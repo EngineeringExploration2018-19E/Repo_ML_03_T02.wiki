@@ -13,7 +13,7 @@
 
 4. Extended flow chart:
 
-
+![screenshot 58](https://user-images.githubusercontent.com/42540912/49574208-df68ca80-f965-11e8-8a49-9722a64bdde0.png)
 
 
 
