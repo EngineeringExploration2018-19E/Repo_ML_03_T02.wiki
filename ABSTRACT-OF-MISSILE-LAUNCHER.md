@@ -1,7 +1,7 @@
-# ABSTRACT
+## ABSTRACT
      Automated missile launcher is a launching device designed to launch a specified range of target and is wireless controlled. Usually these missile launchers are stationary (i.e they are placed on one stationary place and controlled with digital controller).
 ## Types of missile launchers:
-##  ## Based on position of launching missiles:
+## Based on position of launching missiles:
 1.	Horizontal missile launcher
 2.	Vertical missile launcher
 3.	Parabolic missile launcher
