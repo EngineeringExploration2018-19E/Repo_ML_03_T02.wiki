@@ -27,6 +27,3 @@ DRAWING:
 
 
 
-
-
-6. Bill of materials(BOM) for sprint 1:
