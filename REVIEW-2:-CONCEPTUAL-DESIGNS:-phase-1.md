@@ -63,7 +63,7 @@ mechanism|
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--------|------|------|------|------|
-|1.Trasmitting &Receiving signals |
+|1.Trasmitting &Receiving signals |Bleutooth module|Wi-Fi module|Electric Imp||
 ### Concept 1
 ![concept1 - copy](https://user-images.githubusercontent.com/42540912/49565094-0a462500-f94c-11e8-8298-49a93e964c24.jpg)
 
