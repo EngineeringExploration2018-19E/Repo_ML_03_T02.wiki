@@ -1,8 +1,8 @@
 ##  SPRINT-1
- ## 1.SUBSYSTEMS IDENTIFIED: Launching of missiles
+ ## 1.SUBSYSTEMS IDENTIFIED:###  Launching of missiles
 
-## A)NEXT SUBSYSTEM IDENTIFIED: Motion system
-  ## 2.INTIGRATION ASPETCS: Both the systems are integrated by means of acrylic sheet (top base).
+## A)NEXT SUBSYSTEM IDENTIFIED: ### Motion system
+  ## 2.INTIGRATION ASPETCS: ### Both the systems are integrated by means of acrylic sheet (top base).
 
 DRAWING:
 
@@ -29,9 +29,9 @@ DRAWING:
 
 
 
-6.Bill of materials(BOM) for sprint 1:
-|SL.NO|	PART NAME|	MATERIAL WITHWHICH THE PARTIS MADE OF|	DISCRICPTION ABOUT THE PAR|QUANTITY REQUIRED|FABRICACTIONPROCESS IF NEEDED|
-|------
+6.### Bill of materials(BOM) for sprint 1:
+|SL.NO|	PART NAME|	MATERIAL WITHWHICH THE PARTIS MADE OF|	DISCRICPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICACTIONPROCESS IF NEEDED|
+|-------|--------|-------------------------------------------|-----------------------------|------------|------------|
 |1.|	DC motor|	-----|	10 rpm	|1|	…..||
 |2.|	PVC Pipe|	-----|	15 cm and7cm|	2|	Cutting and shaping|
 |3.|	Nylon rod|	nylon|	3cm|	1|	Facing ,drilling|
