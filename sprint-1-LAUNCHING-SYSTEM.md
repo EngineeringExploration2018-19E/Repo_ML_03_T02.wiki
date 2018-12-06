@@ -1,5 +1,5 @@
-## SPRINT-1
-##1.SUBSYSTEMS IDENTIFIED: Launching of missiles
+##  SPRINT-1
+ ##1.SUBSYSTEMS IDENTIFIED: Launching of missiles
 
 ##A)NEXT SUBSYSTEM IDENTIFIED: Motion system
   2.INTIGRATION ASPETCS: Both the systems are integrated by means of acrylic sheet (top base).
