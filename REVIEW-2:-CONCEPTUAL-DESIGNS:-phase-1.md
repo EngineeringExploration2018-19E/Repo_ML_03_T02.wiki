@@ -44,6 +44,26 @@
 
 ![screenshot 44](https://user-images.githubusercontent.com/42540912/49492136-1a430380-f87d-11e8-81a1-a61d456dfdee.png)
 
+### Task 2.6:Complete the morphological chart by exploring the other means of alternative achieving the subsyfunctions
+### Task 2.6: Complete the morphological chart by exploring the other means of alternative 
+ achieving the subfunctions. (You are allowed to use internet to explore means)
+
+|Function|		Mean1	|	Mean2|	Mean3|	Mean4|
+|1.Transmitting &
+Receiving signals|	Bluetooth modules|	Wi-Fi connection|	Electric Imp|	nRF24L01 wireless modules|
+|2.storing of missiles|	Cylindrical|	Square|	Octagonal|	Heptagonal|
+|3.Sensing|	IR sensors|	Magnetometer
+Acoustics& cameras|	Photodiodes|	accelerometer|
+|4.Setting of barrel position|	Hydraulics|	Linkage|	Pulley and motor|	DC motor|
+|5.Missile launching |	Roller mechanism|	Spring 
+mechanism|	Catapult
+mechanism|	Combustion
+Explosive gas
+mechanism|
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--------|------|------|------|------|
+|1.Trasmitting &Receiving signals |
 ### Concept 1
 ![concept1 - copy](https://user-images.githubusercontent.com/42540912/49565094-0a462500-f94c-11e8-8298-49a93e964c24.jpg)
 
