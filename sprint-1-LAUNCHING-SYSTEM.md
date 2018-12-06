@@ -30,15 +30,3 @@ DRAWING:
 
 
 6. Bill of materials(BOM) for sprint 1:
-|sl no.|Part name|MATERIAL WITH WHICH THE PARTIS MADE OF|DISCRICPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICACTION PROCESS IF NEEDED|
-|--------|--------|--------|--------|--------|-------|
-|1.|DC motor|    |10 rpm|1|  |
-|2.|PVC Pipe|  |15 cm and7cm|2|Cutting and shaping|
-|3.|Nylon rod|nylon|3cm|1|Facing ,drilling|
-|4.|Form board|  |11.5 * 6 cm|2|   |
-|5.|Metal spokes|metal|7 cm|3|   |
-|6.|Rubber band	rubber|  |10|  |
-|7.|Acrylic sheet|Polymethyl methacrylate(PMMA)|35*25cm	|1| |
-|8.|L clamp|metal|2 inch|7|   |
-|9.|Ping pong balls|plastic|Diameter of 4 cm|4|  |
-	
