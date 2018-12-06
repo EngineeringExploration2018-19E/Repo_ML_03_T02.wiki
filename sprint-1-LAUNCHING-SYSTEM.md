@@ -5,10 +5,10 @@
   2.INTIGRATION ASPETCS: Both the systems are integrated by means of acrylic sheet (top base).
 
 DRAWING:
-![sprint 1](https://user-images.githubusercontent.com/42540912/49567403-9dcf2400-f953-11e8-8a78-336ccb306611.jpg)
 
 3. Drawing of the subsystem:
- 
+ ![sprint 1](https://user-images.githubusercontent.com/42540912/49567403-9dcf2400-f953-11e8-8a78-336ccb306611.jpg)
+
 4.Electronic circuit diagram
   :
 
