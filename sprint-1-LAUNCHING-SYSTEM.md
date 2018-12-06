@@ -7,7 +7,8 @@
 DRAWING:
 
 3. Drawing of the subsystem:
- 
+ ![sprint 1](https://user-images.githubusercontent.com/42540912/49570185-015d4f80-f95c-11e8-90dc-8e8c210cd20f.jpg)
+
 
 4.Electronic circuit diagram
   :![sprint 1 circuit](https://user-images.githubusercontent.com/42540912/49567587-32398680-f954-11e8-9396-27d5ce62c662.jpg)
