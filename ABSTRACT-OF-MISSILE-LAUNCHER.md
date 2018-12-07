@@ -12,7 +12,8 @@
 1.	Caterpillar tracks
 2.	Chained wheels
 3.	Tyre
-  As per our need statement we have to design and build an automated missile launcher that should launch at least 4 missiles at distance of 8 feet. It should be wireless controlled and all terrain movable. 
+
+    As per our need statement we have to design and build an automated missile launcher that should launch at least 4 missiles at distance of 8 feet. It should be wireless controlled and all terrain movable. 
   As per our launching system, balls are reloaded in semi-circular cylindrical pipe. The balls are launched with the help of L-shaped shaft attached to DC motor. When the motor rotates half circle the shaft pulls the spokes backward with its corresponding radius at specific angle. When the motor rotates another half circle the shaft releases the spokes. The spokes hit the ball with respective force applied due to released spokes and the ball is launched tracing a parabolic path.
    Motion of missile launcher and launching system are controlled by Bluetooth module with the help of MIT app.
 
