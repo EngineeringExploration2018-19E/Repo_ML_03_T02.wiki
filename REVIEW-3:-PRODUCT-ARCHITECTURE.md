@@ -61,4 +61,4 @@
 
 
 ## step 5: Geometric Layout
-
+![img_20181206_122227 1](https://user-images.githubusercontent.com/42540912/49626927-18ef1380-fa02-11e8-95bf-01650d5dddc9.jpg)
